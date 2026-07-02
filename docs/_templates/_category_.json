@@ -1,0 +1,9 @@
+{
+  "label": "Templates",
+  "position": 99,
+  "className": "sidebar-templates",
+  "link": {
+    "type": "generated-index",
+    "description": "Copy-paste starting points for new pages. Duplicate a template, rename it, and drop it into the right section."
+  }
+}

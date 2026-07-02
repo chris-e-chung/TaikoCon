@@ -1,0 +1,8 @@
+{
+  "label": "Taiko Groups",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "Active taiko ensembles by region."
+  }
+}

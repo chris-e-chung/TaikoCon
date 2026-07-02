@@ -1,0 +1,30 @@
+/**
+ * Global CSS. Docusaurus bundles Infima (https://infima.dev) — override its
+ * CSS variables here to restyle the whole site.
+ *
+ * Change --ifm-color-primary to change the accent color, --ifm-font-family-base
+ * to change the site font, and see Infima's docs for the full variable list.
+ */
+
+:root {
+  --ifm-color-primary: #b8322a;
+  --ifm-color-primary-dark: #a52d26;
+  --ifm-color-primary-darker: #9c2a23;
+  --ifm-color-primary-darkest: #80231d;
+  --ifm-color-primary-light: #c94a41;
+  --ifm-color-primary-lighter: #cf554d;
+  --ifm-color-primary-lightest: #d97771;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #f0857e;
+  --ifm-color-primary-dark: #ec6960;
+  --ifm-color-primary-darker: #ea5a51;
+  --ifm-color-primary-darkest: #e33a2f;
+  --ifm-color-primary-light: #f4a19c;
+  --ifm-color-primary-lighter: #f5b0ab;
+  --ifm-color-primary-lightest: #f8ceca;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
